@@ -153,6 +153,6 @@ const init = function () {
   addRecipeView.addHandlerUpload(controlAddRecipe);
   recipeView.addHandlerRating(controlRating);
   recipeView.addHandlerIngredientCheck(controlIngredientCheck);
-  console.log('welcome');
+  console.log('welcome12132');
 };
 init();
