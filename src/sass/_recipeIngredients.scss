@@ -1,0 +1,18 @@
+.ingredient__check {
+  margin-right: 8px;
+  cursor: pointer;
+  transform: scale(1.2);
+}
+
+.recipe__ingredient label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.recipe__ingredient input:checked + label {
+  opacity: 0.6;
+  text-decoration: line-through;
+}
